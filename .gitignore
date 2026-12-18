@@ -1,0 +1,9 @@
+Set-Content -Path .\.gitignore -Value @"
+target/
+**/target/
+.idea/
+*.iml
+.vscode/
+.env
+*.log
+"@
